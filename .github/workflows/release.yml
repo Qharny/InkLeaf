@@ -92,7 +92,7 @@ jobs:
       - name: Build APKs
         run: |
           flutter build apk --release
-          flutter build apk --release --split-per-abi
+          flutter build apk --release --split-per-abi --android-project-arg=force-version-code-ignoring-abi=true
 
       - name: Collect the downloads
         env:

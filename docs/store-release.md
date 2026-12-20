@@ -87,6 +87,11 @@ later release couldn't install over a debug-signed APK.
 **To release:**
 
 1. Set `version:` in `pubspec.yaml`. Raise the number after `+` every time.
+   It's the Android version code for every APK and for the Play bundle.
+   v1.0.0's per-processor APKs got 1001 to 4001 (Flutter added 1000 × ABI),
+   so numbering restarts at 5000 with 1.1.0. The workflow now builds those
+   APKs with `force-version-code-ignoring-abi`, so all of a release's APKs
+   share one number and any of them installs over an older one.
 2. Write `release-notes/v<version>.md`: what's new and the known issues.
    It becomes the text of the release, followed by install instructions.
    The workflow stops if the file is missing.
