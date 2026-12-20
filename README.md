@@ -134,8 +134,8 @@ flutter run --release   # debug builds are much slower than the real app
   (reminders) when first used. Exact reminder timing uses the "Alarms &
   reminders" permission where Android allows it; otherwise reminders may
   arrive a few minutes late.
-- **iOS:** text recognition needs iOS 15.5 or newer. On your first iOS
-  build, set `platform :ios, '15.5'` in the generated `ios/Podfile`. Sharing
+- **iOS:** needs iOS 15.6 or newer (for voice transcription). On your first iOS
+  build, set `platform :ios, '15.6'` in the generated `ios/Podfile`. Sharing
   into Inkleaf needs a Share Extension target, which isn't set up yet.
 
 - **Releasing:** store policy notes, signing and the answers for Play
