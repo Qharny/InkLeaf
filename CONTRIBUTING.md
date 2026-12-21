@@ -25,7 +25,7 @@ Please don't put private notes, photos or recordings in an issue.
 Issues labelled
 [`good first issue`](https://github.com/Qharny/InkLeaf/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 are a good place to start. The *Known issues* in the
-[latest release notes](release-notes/v1.0.0.md) are also open for anyone.
+[latest release notes](release-notes/v1.1.0.md) are also open for anyone.
 
 Leave a comment on the issue before you start, so two people don't build the
 same thing.
